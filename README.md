@@ -1,6 +1,6 @@
 # Hi, I'm Gandavarapu Kamalani Sri 👋
 
-### Computer Science Undergraduate | Python Developer | Aspiring Open-Source Contributor
+### CSE Undergraduate | Python, C++ & Java | Exploring Cloud Computing & AI | Aspiring GSoC 2027 Contributor
 
 I'm a Computer Science and Engineering undergraduate at R.M.K. Engineering College, passionate about building practical software solutions and exploring emerging technologies.
 
@@ -14,7 +14,6 @@ I'm currently pursuing the Cloud Computing domain and an Honours degree in Artif
 - Python
 - C++
 - Java
-- C
 - JavaScript
 
 **Technologies & Tools**
